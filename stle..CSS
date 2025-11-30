@@ -1,0 +1,51 @@
+.c2{
+    position: static;
+    background-color: aqua;
+    width: 100px;
+    height: 100px;
+    border: 2px solid blue;
+    opacity: 0.1;
+}
+
+.c1{
+    position: sticky;
+    background-color: yellow;
+    width: 100px;
+    height: 100px;
+    border: 2px solid blue;
+    top: 1px;
+    left: 20px;
+        opacity: 0.3;
+}
+
+.c4 {
+    position: relative;
+    background-color: orange;
+    width: 400px;
+    height: 100px;
+    border: 2px solid blue;
+    left: 100px;
+        opacity: 0.6;
+}
+
+.c3 {
+    position: absolute;
+    background-color: orchid;
+    width: 200px;
+    height: 40px;
+    border: 2px solid blue;
+    top: 0px;
+    left: 100px;
+        opacity: 1;
+}
+
+.c5 {
+    position: fixed;
+    background-color: orchid;
+    width: 200px;
+    height: 50px;
+    border: 2px solid blue;
+    top: 0px;
+    right: 20px;
+        opacity: 1.2;
+}
